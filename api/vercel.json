@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "api/bybit.js": {
+      "runtime": "nodejs20.x",
+      "memory": 128,
+      "maxDuration": 10,
+      "regions": ["sin1"]
+    }
+  }
+}
